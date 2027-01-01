@@ -10,7 +10,7 @@ Package {
     src: "."
     caps: [.Clock, .Fs, .Net, .Process, .Random, .Scheduler]
     deps: [
-        Dep { name: "http", caps: [.Clock, .Fs, .Net, .Process, .Random, .Scheduler] }
+        Dep { name: "http", caps: [.Clock, .Fs, .Net, .Process, .Random, .Scheduler], allow_ffi: true }
         Dep { name: "tls", caps: [.Fs] }
         Dep { name: "tls.io", caps: [.Fs, .Net] }
     ]
